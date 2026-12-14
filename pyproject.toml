@@ -1,0 +1,4 @@
+[project]
+name = "maviv"
+version = "0.1.0"
+description = "maviv - header fold for email addresses and headers, in Python"
